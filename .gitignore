@@ -1,0 +1,34 @@
+# 编译生成的文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# 测试相关
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 虚拟环境
+venv/
+.env/
+.venv/
+
+# IDE配置
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 日志文件
+*.log
+
+# 临时文件
+*.tmp
+*.temp
